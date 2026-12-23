@@ -1,0 +1,7 @@
+schema = 1
+id = "shift-hover"
+name = "Shift Hover"
+version = "0.1.0"
+description = "Hold Shift to move the mouse across panes without focusing them."
+icon = "mouse-pointer"
+window = "window.luau"
