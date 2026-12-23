@@ -13,7 +13,7 @@ Press Shift before the mouse leaves the pane: the plugin needs a moment (about
 ## Install
 
 ```sh
-tern plugin install git@github.com:phfr/tern-shift-hover.git
+tern plugin install https://github.com/phfr/tern-shift-hover.git
 ```
 
 If a copy is already installed, add `--force` to replace it.
